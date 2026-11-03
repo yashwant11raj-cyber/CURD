@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculate churn rate</title>
+  </head>
+  <body>
+    <form method="POST">
+      {% csrf_token %}
+      <h1>Churn Rate Calculation</h1>
+      <label>Customer at Start:</label>
+      <input type="number" name="sc" /><br /><br />
+
+      <label>Customer lost:</label>
+      <input type="number" name="lc" /><br /><br />
+      <button>Calculate</button>
+      <h3>Start Value : {{ sv }}</h3>
+      <h3>Lost Value : {{ lv }}</h3>
+      <h3>Churn Rate : {{ cr }}</h3>
+    </form>
+  </body>
+</html>
