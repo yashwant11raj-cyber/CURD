@@ -98,8 +98,17 @@ urlpatterns = [
 
 ## OUTPUT
 
-![alt text](<EXPERIMENT-3/Screenshot 2026-11-03 092326.png>)
-![alt text](<EXPERIMENT-3/Screenshot 2026-11-03 092410.png>)
+Churn Rate calculator:
+
+![Churn Rate Calculator](<EXPERIMENT-3/Screenshot 2026-11-03 092326.png>)
+
+Sample Input:
+
+![Input](<EXPERIMENT-3/Screenshot 2026-12-02 104054.png>)
+
+Sample Output:
+
+![Output](<EXPERIMENT-3/Screenshot 2026-11-03 092410.png>)
 
 ## RESULT
 
